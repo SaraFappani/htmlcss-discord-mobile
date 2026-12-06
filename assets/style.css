@@ -1,0 +1,60 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+body {
+    width: 512px;
+    background-color: #1A1C7B;
+    color: white;
+    text-align: center;
+}
+
+
+img {
+    width: 100%;
+    height: auto;
+}
+
+html {
+    background-color: white;
+}
+
+p {
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 450;
+    font-style: normal;
+    margin: 20px;
+}
+
+h1 {
+    font-family: "Sigmar", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    margin: 20px;
+    font-size: 40px;
+    line-height: 1;
+}
+
+.Slide-1 {
+    margin: 50px;
+    border: 50px;
+}
+
+button {
+    display: block;
+    text-align: center;
+    padding: 10px;
+    margin: 10px;
+    width: 100%;
+    border-radius: 10px;
+
+}
+
+.Open-Discord {
+    background-color: darkcyan;
+}
