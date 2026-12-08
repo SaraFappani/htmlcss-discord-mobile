@@ -45,6 +45,7 @@ h2 {
 
 .Slide-1 {
     text-align: center;
+
 }
 
 .box {
@@ -85,12 +86,26 @@ video {
     left: 35%;
 }
 
+header {
+    position: relative;
+}
+
 .mascotte {
-    width: 7%;
+    width: 15%;
     position: absolute;
     left: 5%;
 }
 
 .Contatti {
     line-height: 0.5;
+}
+
+.Contattaci {
+    margin: 50px 20px;
+}
+
+.Piè {
+    background-color: cornsilk;
+    color: black;
+    padding: 5px;
 }
