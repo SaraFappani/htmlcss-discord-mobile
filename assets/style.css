@@ -84,3 +84,13 @@ video {
     top: -10%;
     left: 35%;
 }
+
+.mascotte {
+    width: 7%;
+    position: absolute;
+    left: 5%;
+}
+
+.Contatti {
+    line-height: 0.5;
+}
