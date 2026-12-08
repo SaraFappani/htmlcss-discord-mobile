@@ -10,17 +10,13 @@ body {
     width: 512px;
     background-color: #1A1C7B;
     color: white;
-    text-align: center;
+
 }
 
 
 img {
     width: 100%;
     height: auto;
-}
-
-html {
-    background-color: white;
 }
 
 p {
@@ -31,30 +27,60 @@ p {
     margin: 20px;
 }
 
-h1 {
+h1,
+h2 {
     font-family: "Sigmar", sans-serif;
     font-weight: 400;
     font-style: normal;
     margin: 20px;
     font-size: 40px;
     line-height: 1;
+    text-transform: uppercase;
+}
+
+.Slide {
+    margin: 15% 10%;
+
 }
 
 .Slide-1 {
-    margin: 50px;
-    border: 50px;
+    text-align: center;
+}
+
+.box {
+    background: linear-gradient(180deg, #5459a9, #29256d);
+    border-radius: 10%;
+    padding: 80px 20px 40px;
+    position: relative;
 }
 
 button {
     display: block;
     text-align: center;
-    padding: 10px;
-    margin: 10px;
+    margin: 5% 0;
     width: 100%;
-    border-radius: 10px;
-
+    border-radius: 20px;
+    height: 60px;
+    font-size: large;
+    border: none;
 }
 
 .Open-Discord {
-    background-color: darkcyan;
+    background-color: rgba(87, 87, 226, 0.918);
+    color: white;
+}
+
+video {
+    display: block;
+    width: 90%;
+    height: auto;
+    margin: 10% auto;
+    border-radius: 50px;
+}
+
+.logo {
+    width: 30%;
+    position: absolute;
+    top: -10%;
+    left: 35%;
 }
