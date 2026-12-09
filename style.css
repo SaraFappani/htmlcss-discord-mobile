@@ -4,19 +4,14 @@
     padding: 0;
 }
 
-
-
 body {
     width: 512px;
     background-color: #1A1C7B;
     color: white;
-
 }
-
 
 img {
     width: 100%;
-    height: auto;
 }
 
 p {
@@ -40,12 +35,10 @@ h2 {
 
 .Slide {
     margin: 15% 10%;
-
 }
 
 .Slide-1 {
     text-align: center;
-
 }
 
 .box {
@@ -80,10 +73,12 @@ video {
 }
 
 .logo {
-    width: 30%;
+    width: 100%;
+    height: auto;
     position: absolute;
-    top: -10%;
-    left: 35%;
+    top: -50%;
+    left: 50%;
+    translate: -50% 0;
 }
 
 header {
@@ -94,6 +89,7 @@ header {
     width: 15%;
     position: absolute;
     left: 5%;
+    ;
 }
 
 .Contatti {
